@@ -1,0 +1,41 @@
+PNNL DISCLAIMER AND LICENSE NOTICE
+====================================
+
+This site uses data from the IM3 Open Source Data Center Atlas, published by
+Pacific Northwest National Laboratory (PNNL) under the U.S. Department of Energy.
+
+Dataset: IM3 Open Source Data Center Atlas
+Publisher: Pacific Northwest National Laboratory (PNNL)
+DOI: 10.57931/2550666
+URL: https://doi.org/10.57931/2550666
+Year: 2025
+
+The data is derived from OpenStreetMap and is subject to the OpenStreetMap
+Open Database License (ODbL).
+
+OPEN DATABASE LICENSE (ODbL) ATTRIBUTION
+-----------------------------------------
+This dataset is made available under the Open Database License (ODbL):
+https://opendatacommons.org/licenses/odbl/
+
+You are free to copy, distribute, transmit, and adapt the data, as long as
+you credit the IM3 Open Source Data Center Atlas and OpenStreetMap contributors.
+If you alter, transform, or build upon this data, you may distribute the result
+only under the same licence.
+
+© OpenStreetMap contributors. Data from openstreetmap.org is available under
+the Open Database License.
+
+ACKNOWLEDGMENT
+--------------
+This research was supported by the U.S. Department of Energy, Office of Science,
+as part of research in MultiSector Dynamics, Earth and Environmental System
+Modeling Program.
+
+DISCLAIMER
+----------
+This site is not affiliated with, endorsed by, or officially connected to PNNL,
+the U.S. Department of Energy, or the OpenStreetMap Foundation.
+
+The data is provided "as-is" with no warranty of accuracy, completeness, or
+fitness for any particular purpose. Users should verify critical data independently.
